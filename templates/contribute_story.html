@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contribute Your Story - Voices of PyLadies Manila</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: #EC407A;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 0.5rem;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            font-weight: 300;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        /* Main Content */
+        main {
+            padding: 3rem 0;
+        }
+        
+        .intro {
+            text-align: center;
+            margin-bottom: 3rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .intro h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #EC407A;
+        }
+        
+        .intro p {
+            font-size: 1.1rem;
+            color: #555;
+        }
+        
+        /* Form Styles */
+        .form-container {
+            background: white;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #555;
+        }
+        
+        input[type="text"],
+        input[type="email"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        textarea:focus,
+        select:focus {
+            border-color: #EC407A;
+            outline: none;
+        }
+        
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .file-upload {
+            border: 2px dashed #ddd;
+            border-radius: 4px;
+            padding: 2rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        .file-upload:hover {
+            border-color: #EC407A;
+        }
+        
+        .file-upload input {
+            display: none;
+        }
+        
+        .file-upload label {
+            cursor: pointer;
+            color: #EC407A;
+            font-weight: 600;
+        }
+        
+        .file-info {
+            font-size: 0.9rem;
+            color: #777;
+            margin-top: 0.5rem;
+        }
+        
+        .submit-btn {
+            background-color: #EC407A;
+            color: white;
+            border: none;
+            padding: 0.75rem 2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            display: block;
+            width: 100%;
+            margin-top: 1.5rem;
+        }
+        
+        .submit-btn:hover {
+            background-color: #d81b60;
+        }
+        
+        .guidelines {
+            background-color: #f5f5f5;
+            border-left: 4px solid #EC407A;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-radius: 0 4px 4px 0;
+        }
+        
+        .guidelines h3 {
+            color: #EC407A;
+            margin-bottom: 1rem;
+        }
+        
+        .guidelines ul {
+            padding-left: 1.5rem;
+        }
+        
+        .guidelines li {
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .intro h2 {
+                font-size: 1.7rem;
+            }
+            
+            .form-container {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Voices of PyLadies Manila</h1>
+            <p class="tagline">Share your story with the community</p>
+        </div>
+    </header>
+    
+    <main>
+        <div class="container">
+            <section class="intro">
+                <h2>Share Your Journey</h2>
+                <p>Your story matters! Contribute your audio story to inspire other women in the Python community. Share your experiences, challenges, and achievements in your journey as a Python developer.</p>
+            </section>
+            
+            <div class="form-container">
+                <div class="guidelines">
+                    <h3>Submission Guidelines</h3>
+                    <ul>
+                        <li>Audio should be clear and recorded in a quiet environment</li>
+                        <li>Keep your story between 2-5 minutes in length</li>
+                        <li>Focus on your personal journey with Python and programming</li>
+                        <li>Accepted formats: MP3, WAV, or M4A</li>
+                        <li>Maximum file size: 25MB</li>
+                    </ul>
+                </div>
+                
+                <form id="story-submission-form">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="role">Current Role/Position</label>
+                        <input type="text" id="role" name="role" placeholder="e.g., Data Scientist, Backend Developer, Student">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="story-title">Story Title *</label>
+                        <input type="text" id="story-title" name="story-title" required placeholder="Give your story a compelling title">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="story-description">Story Description *</label>
+                        <textarea id="story-description" name="story-description" required placeholder="Briefly describe what your story is about"></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Audio Recording *</label>
+                        <div class="file-upload">
+                            <input type="file" id="audio-file" name="audio-file" accept="audio/*" required>
+                            <label for="audio-file">Click to upload your audio file</label>
+                            <p class="file-info">MP3, WAV, or M4A files up to 25MB</p>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="consent">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            I give permission for my story to be shared on the Voices of PyLadies Manila platform
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Submit Your Story</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>Voices of PyLadies Manila</p>
+            <p>Celebrating the journeys of women in Python development</p>
+            <p>© 2023 PyLadies Manila</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('story-submission-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // In a real implementation, you would handle form submission here
+            alert('Thank you for sharing your story! We will review your submission and get back to you soon.');
+            this.reset();
+        });
+
+        // Update file info when a file is selected
+        document.getElementById('audio-file').addEventListener('change', function(e) {
+            const fileInfo = document.querySelector('.file-info');
+            if (this.files.length > 0) {
+                const file = this.files[0];
+                fileInfo.textContent = `Selected: ${file.name} (${(file.size / (1024 * 1024)).toFixed(2)} MB)`;
+            } else {
+                fileInfo.textContent = 'MP3, WAV, or M4A files up to 25MB';
+            }
+        });
+    </script>
+</body>
+</html>
